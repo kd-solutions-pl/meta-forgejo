@@ -1,7 +1,7 @@
 SUMMARY = "Forgejo self-hosted lightweight software forge"
 DESCRIPTION = "Forgejo is a self-hosted lightweight software forge."
 HOMEPAGE = "https://forgejo.org/"
-LICENSE = "MIT"
+LICENSE = "GPL-3.0-or-later"
 LIC_FILES_CHKSUM = "file://src/${GO_IMPORT}/LICENSE;md5=1ebbd3e34237af26da5dc08a4e440464"
 
 SRC_URI = " \
@@ -17,7 +17,7 @@ SRC_URI = " \
     file://0002-Allow-native-Go-for-generators.patch \
     file://npm-shrinkwrap.json \
 "
-SRCREV = "753f7edc775a97e66cd13d410404d5edc99b6b04"
+SRCREV = "322cc3ee8c41c1c9c34048412f40f234fdb7ce67"
 
 GO_IMPORT = "forgejo.org"
 
